@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light">
+
+    <!-- Header Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding_horizontal"
+        android:background="@color/header_surface">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/manage_jobs"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_title_size"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/screen_padding_top" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_4dp"
+            android:text="@string/recruiter_manage_hint"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_label_size" />
+    </LinearLayout>
+
+    <!-- Empty State -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="@dimen/screen_padding_horizontal">
+
+            <TextView
+                android:id="@+id/tvManageJobsEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/manage_jobs_empty"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_body_size"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Jobs List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvManageJobs"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingTop="@dimen/spacing_12dp"
+            android:paddingStart="@dimen/item_card_margin_horizontal"
+            android:paddingEnd="@dimen/item_card_margin_horizontal"
+            android:paddingBottom="@dimen/spacing_16dp" />
+    </FrameLayout>
+</LinearLayout>

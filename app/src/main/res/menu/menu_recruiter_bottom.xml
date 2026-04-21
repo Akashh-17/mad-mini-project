@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_recruiter_dashboard"
+        android:icon="@drawable/ic_nav_dashboard"
+        android:title="@string/dashboard" />
+    <item
+        android:id="@+id/menu_recruiter_applicants"
+        android:icon="@drawable/ic_nav_applicants"
+        android:title="@string/applicants" />
+    <item
+        android:id="@+id/menu_recruiter_add_job"
+        android:icon="@drawable/ic_nav_post"
+        android:title="@string/post_job" />
+    <item
+        android:id="@+id/menu_recruiter_manage_jobs"
+        android:icon="@drawable/ic_nav_manage"
+        android:title="@string/manage_jobs" />
+    <item
+        android:id="@+id/menu_recruiter_profile"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/profile" />
+</menu>
+

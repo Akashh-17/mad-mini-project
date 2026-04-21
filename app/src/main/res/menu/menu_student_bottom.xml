@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_student_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/home" />
+    <item
+        android:id="@+id/menu_student_jobs"
+        android:icon="@drawable/ic_nav_jobs"
+        android:title="@string/jobs" />
+    <item
+        android:id="@+id/menu_student_apply"
+        android:icon="@drawable/ic_nav_applications"
+        android:title="@string/applications" />
+    <item
+        android:id="@+id/menu_student_analytics"
+        android:icon="@drawable/ic_nav_analytics"
+        android:title="@string/analytics" />
+    <item
+        android:id="@+id/menu_student_profile"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/profile" />
+</menu>
+

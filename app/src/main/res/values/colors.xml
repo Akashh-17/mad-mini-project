@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- System Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Brand Colors (Professional Blue) -->
+    <color name="blue_primary">#2563EB</color>
+    <color name="blue_primary_dark">#1D4ED8</color>
+    <color name="blue_primary_light">#DBEAFE</color>
+    <color name="blue_container">#EFF6FF</color>
+
+    <!-- Text Colors (Professional Hierarchy) -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_tertiary">#9CA3AF</color>
+    <color name="text_hint">#D1D5DB</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#F9FAFB</color>
+    <color name="header_surface">#FFFFFF</color>
+
+    <!-- Status / Stage Colors -->
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_accepted">#10B981</color>
+    <color name="status_rejected">#EF4444</color>
+    <color name="status_interviewing">#3B82F6</color>
+    <color name="status_shortlisted">#8B5CF6</color>
+
+    <!-- Application Stage Colors -->
+    <color name="stage_applied">#60A5FA</color>
+    <color name="stage_shortlisted">#F59E0B</color>
+    <color name="stage_interview">#06B6D4</color>
+    <color name="stage_offer">#10B981</color>
+    <color name="stage_rejected">#EF4444</color>
+
+    <!-- Action Colors -->
+    <color name="danger_red">#EF4444</color>
+    <color name="success_green">#10B981</color>
+    <color name="info_blue">#3B82F6</color>
+
+    <!-- Border & Divider Colors -->
+    <color name="border_light">#E5E7EB</color>
+    <color name="divider">#F3F4F6</color>
+
+    <!-- Button + Surface Tokens -->
+    <color name="button_primary_bg">#2563EB</color>
+    <color name="button_primary_text">#FFFFFFFF</color>
+    <color name="button_secondary_bg">#FFFFFF</color>
+    <color name="button_secondary_text">#2563EB</color>
+    <color name="button_danger_bg">#FEE2E2</color>
+    <color name="button_danger_text">#B91C1C</color>
+    <color name="nav_surface">#FFFFFF</color>
+</resources>
+
+
+
+

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light">
+
+    <!-- Header Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding_horizontal"
+        android:background="@color/white">
+
+        <TextView
+            android:id="@+id/tvJobTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Applicants"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_title_size"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/screen_padding_top" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_4dp"
+            android:text="Manage and review job applicants"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_label_size" />
+    </LinearLayout>
+
+    <!-- Applicants List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvJobApplicants"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/spacing_12dp"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/item_card_margin_horizontal"
+        android:paddingEnd="@dimen/item_card_margin_horizontal"
+        android:paddingBottom="@dimen/spacing_16dp" />
+</LinearLayout>
+
+

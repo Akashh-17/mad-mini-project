@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "739297373635",
+    "firebase_url": "https://smart-internship-5a668-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-internship-5a668",
+    "storage_bucket": "smart-internship-5a668.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739297373635:android:7f964be32a52b5749de176",
+        "android_client_info": {
+          "package_name": "com.example.smart_internship"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "739297373635-7h0cp5vue8sve7pqum7slrribjetpvf4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9FSWbejsuXBFAduhmWierem3sxA2ECEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "739297373635-7h0cp5vue8sve7pqum7slrribjetpvf4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
+
